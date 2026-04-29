@@ -1,0 +1,21 @@
+// 🎯 COLORES PRINCIPALES
+$color-base: #120302;        // fondo general (negro rojizo)
+$color-surface: #1a0a1a;     // cards / navbar
+$color-marca: #00d4c0;       // color principal (turquesa pro)
+$color-hover: #00fff0;       // hover más brillante
+
+// 📝 TEXTOS
+$color-txt: #ffffff;         // texto principal
+$color-txt2: #bfbfbf;        // texto secundario
+
+// 🔲 BORDES Y DETALLES
+$color-border: rgba(255, 255, 255, 0.1);
+$color-shadow: rgba(0, 0, 0, 0.4);
+
+// 🌈 GRADIENTES
+$gradient-main: linear-gradient(270deg, #120302, #1a0a1a, #120302);
+$gradient-accent: linear-gradient(135deg, #00d4c0, #00fff0);
+
+// ⚡ EFECTOS
+$transition: all 0.3s ease;
+$radius: 12px;

@@ -1,0 +1,118 @@
+@use "../utilities/variables" as *;
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10%;
+  position: relative;
+
+  background: linear-gradient(to bottom, $color-base, $color-surface);
+
+  .hero-content {
+    max-width: 500px;
+  }
+
+  h1 {
+    font-size: 3rem;
+    color: $color-txt;
+
+    span {
+      color: $color-marca;
+    }
+  }
+
+  h2 {
+    margin-top: 10px;
+    font-size: 1.5rem;
+    color: $color-txt2;
+  }
+
+  p {
+    margin-top: 15px;
+    color: $color-txt2;
+    line-height: 1.5;
+  }
+
+  .buttons {
+    margin-top: 25px;
+
+    a {
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-right: 10px;
+      transition: 0.3s;
+    }
+
+    .primary {
+      background: $color-marca;
+      color: #000;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      }
+    }
+
+    .secondary {
+      border: 1px solid $color-marca;
+      color: $color-marca;
+
+      &:hover {
+        background: $color-marca;
+        color: #000;
+      }
+    }
+  }
+
+  /* 💻 BLOQUE DE CÓDIGO */
+  .hero-code {
+    background: $color-surface;
+    border: 1px solid $color-border;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    max-width: 350px;
+
+    pre {
+      margin: 0;
+    }
+
+    code {
+      font-family: monospace;
+      color: $color-marca;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+  }
+
+  .scroll {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: $color-txt2;
+    font-size: 1.2rem;
+    animation: bounce 1.5s infinite;
+  }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, 10px); }
+}
+
+/* 📱 Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 40px;
+
+    .hero-code {
+      max-width: 100%;
+    }
+  }
+}
