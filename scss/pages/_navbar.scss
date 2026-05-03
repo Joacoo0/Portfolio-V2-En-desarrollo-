@@ -42,7 +42,7 @@ body {
 
 .logo a:hover {
   transform: scale(1.05);
-  color: #710ee9;
+  color: $color-hover;
 }
 
 .nav {
@@ -95,7 +95,7 @@ body {
 }
 
 .btn-contacto:hover {
-  background: #710ee9;
+  background: $color-hover;
   transform: translateY(-2px);
 }
 
@@ -142,7 +142,7 @@ body {
     right: -100%;
     width: 100%;
     height: calc(100vh - 75px);
-    background: #0f172a;
+    background: $gradient-main;
     flex-direction: column;
     justify-content: center;
     align-items: center;
